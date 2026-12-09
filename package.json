@@ -1,0 +1,9 @@
+{
+  "name": "voice-studio-registry",
+  "version": "0.6.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "engines": "node --experimental-strip-types src/engine_registry.ts"
+  }
+}

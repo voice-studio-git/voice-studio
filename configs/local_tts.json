@@ -1,0 +1,6 @@
+{
+  "offlineOnly": true,
+  "sampleRateHz": 24000,
+  "defaultEngine": "chatterbox",
+  "venvIsolation": true
+}
